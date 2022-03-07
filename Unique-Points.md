@@ -1,5 +1,3 @@
-### Unique Selling Points
-
 - Usage of the uncommon third person perspective, allowing for visual storytelling and fast paced combat, and also for more varied in-game encounters.
 - A narrow but well established set of abilities and upgrades, allowing for players to chain together attacks and maintain momentum through each level and combat zone.
 - Horizontal progression, where abilities and upgrades are more important than a characters level, both allowing for more replayability, and incentivising players to explore.
