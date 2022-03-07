@@ -1,5 +1,3 @@
-# Game Title: Astro
-
 ### Mission Statement
 
 Design a fun but challenging game, that rewards players for exploration with new abilities, which incentivises experimentation.
