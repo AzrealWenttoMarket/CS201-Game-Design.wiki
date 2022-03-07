@@ -2,4 +2,4 @@
 
 ## What you will find inside
 
-The wiki page detailing all of the relevant information for a game design document
+The wiki pages detailing all of the relevant information for a game design document
