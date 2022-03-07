@@ -1,7 +1,5 @@
-![Start Menu.PNG](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/329f3896-6c85-488d-afea-97b80cd5d54b/Start_Menu.png)
+![Start Menu](https://user-images.githubusercontent.com/85328883/156984716-a72fd959-9fc0-4808-a8f1-b6c4386a4faf.PNG)
+![Pasue Menu](https://user-images.githubusercontent.com/85328883/156984724-cdd47ed2-b966-41d0-9f6b-01eaad7aac32.PNG)
+![In Game UI](https://user-images.githubusercontent.com/85328883/156984734-cd988842-50e2-480a-8e4b-a29c4ca041ea.PNG)
+![Ability Wheel Menu](https://user-images.githubusercontent.com/85328883/156984737-ef766efa-7a8b-425a-83e9-0c77a502dd75.PNG)
 
-![In Game UI.PNG](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/424b5192-6ba8-4bf7-a906-185690ae5da1/In_Game_UI.png)
-
-![Pasue Menu.PNG](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9756a48e-7fd4-4150-9889-3d7ed88b9666/Pasue_Menu.png)
-
-![Ability Wheel Menu.PNG](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c5eb4835-54f2-4902-8523-7c516c2b18cb/Ability_Wheel_Menu.png)
