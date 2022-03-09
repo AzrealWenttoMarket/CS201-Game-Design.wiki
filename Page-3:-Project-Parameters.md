@@ -26,3 +26,5 @@ Target Audience:
 - Age: 16+
 - Gender: any
 - Experience: any level
+
+This target audience was chosen as they are most likely to appreciate the game, its mechanics, and its story. They will likely have experience with the genres the game fits into, also meaning that they will likely have a rough understanding of how to play with little need for a tutorial. However, this game will still remain accessible for individuals who are new to the genre of to gaming as whole. 
