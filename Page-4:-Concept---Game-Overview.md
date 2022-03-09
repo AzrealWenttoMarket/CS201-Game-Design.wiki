@@ -1,5 +1,9 @@
 ## Game Overview
 
+the game focuses on movement first and foremost, with running and a dash ability allowing the player to move quickly in any direction in the X axis. Verticality is not a consideration at this time. Usage of the gun and knife are second in importance, as this pairs with the movement to create dynamic gameplay. Also, a shield, for player protection, is of equal importance as the gun and knife, as it will allow for the player to use their movement in combat more effectively. Ability usage is last, as this is not necessary for the core gameplay.
+
+The run mechanic will be the first mechanism implemented, as it is the easiest. Dash will likely be next, followed by the gun and knife abilities. The other abilities after that are secondary, and not necessary for the 6 week dead line, however they will offer a more complete experience if implemented.
+
 ### Core Functionality / Mechanisms
 
 **Run**
@@ -17,6 +21,8 @@ The ranged form of combat in the game, the gun uses projectiles to damage enemie
 **Knife**
 
 The alternative form of combat, the knife is the short range weapon. It uses a slashing motion, that hits one target at a time. The knife is capable of ignoring some enemies defences. The player starts with the knife, and uses it for potentially the first level or two. After this, the gun will be found. It is expected that the player will learn to balance using the knife and gun, as they have key weaknesses and strengths.
+
+### Secondary Functionality / Gameplay
 
 **Blast**
 
