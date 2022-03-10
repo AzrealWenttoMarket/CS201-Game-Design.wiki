@@ -6,21 +6,29 @@ The run mechanic will be the first mechanism implemented, as it is the easiest. 
 
 ### Core Functionality / Mechanisms
 
+**Health and Defence**
+
+Shields (AKA health) will be measured in hit points (HP). The player begins with 100 HP, which they can potentially upgrade later on. The players shield will be divided into 3 blocks of 33HP each. Each block will be able to restore itself automatically, but a fully depleted block will need to be restored with a consumable item. 
+
 **Run**
 
 The main form of movement in the game. Uses WASD keys; W for up, A for left, S for down, D for right.
+Run will also be an ability used by enemies in the game, as this will allow for gameplay to be more difficult, as enemies will be harder to target and defeat.
 
 **Dash**
 
 Used to dodge incoming attacks, move across areas faster, and also maneuver around enemies to use abilities in advantageous positions. Dash is performed in the direction of the current button being pressed, so if the player is pressing A, the character will dash to the left. This ability is the only one the player starts the game with.
+This ability will only be used by some enemies, to provide a varied experience in combat, and a challenge for the player, since they will be fighting multiple different enemy types.
 
 **Gun**
 
 The ranged form of combat in the game, the gun uses projectiles to damage enemies from a distance. The gun can be upgraded with different upgrade kits found around the game world while players explore. The gun is found early on in the game, right at the start of a level. Upgrades for the gun would possibly include a grenade launcher, spread fire, automatic fire or improved ammo capacity.
+This weapon will be given to typically heavier, more slow moving enemy types, so as to provide balance when the player is fighting them. Different weapon firing modes will be given to enemies with differing levels of mobility. Of course, there may be exceptions to this rule.
 
 **Knife**
 
 The alternative form of combat, the knife is the short range weapon. It uses a slashing motion, that hits one target at a time. The knife is capable of ignoring some enemies defences. The player starts with the knife, and uses it for potentially the first level or two. After this, the gun will be found. It is expected that the player will learn to balance using the knife and gun, as they have key weaknesses and strengths.
+This will be given to the more agile enemy types, as this will be more balanced for the player to fight against. The speed and damage of attacks from these enemies will reflect their level of mobility in combat. There may be exceptions to this rule, as well.
 
 ### Secondary Functionality / Gameplay
 
@@ -43,5 +51,3 @@ This ability allows the player character to absorb some of an enemies health. Th
 ### Other considerations to be made
 
 When and where abilities will be found; will they be easy to reach? or will the player need some level of skill to reach them? Will the player need another ability to be able to reach a new one, meaning if the player misses one, they can’t get any others later?
-
-How will health work? Will health be restored/gained using pickups, or will it be restored through purchasable items like health packs?
